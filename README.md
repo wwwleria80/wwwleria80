@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hey, I'm Valeria 🌸</h1>
   <p><b>Go Backend Developer · PostgreSQL · Learning in Public</b></p>
-  <p><i>Turning ideas into working code, one commit at a time. 🩷</i></p>
+  <p><i>Turning ideas into working code, one commit at a time. ☕🩷</i></p>
 
   <br>
 
@@ -17,15 +17,15 @@
 
 <br>
 
-##  About Me
+## About Me
 
-> **name:** Valeria
-> **role:** 3rd year Software Engineering student
-> **location:** Vologda, Russia
-> **focus:** Backend development with Go
-> **mindset:** "Understanding how things work under the hood"
-> **current:** "Building Football Bot + preparing for Yadro internship 2027"
-> **vibe:** "Coffee, code, and quiet evenings "
+- **name:** Valeria
+- **role:** 3rd year Software Engineering student
+- **location:** Vologda, Russia
+- **focus:** Backend development with Go
+- **mindset:** Understanding how things work under the hood
+- **current:** Building Football Bot + preparing for Yadro internship 2027
+- **vibe:** Coffee, code, and quiet evenings
 
 **Interests:** Go · PostgreSQL · Docker · Linux · Database design · Football analytics
 
@@ -37,9 +37,9 @@ Currently exploring: **Go internals**, **PostgreSQL triggers**, **Telegram Bot A
 
 <br>
 
-##  What I'm Building
+## What I'm Building
 
-###  Football Bot (in progress)
+### Football Bot (in progress)
 
 Telegram-бот для интерактивного доступа к статистике футбольных матчей.
 Использует базу данных из моей курсовой работы.
@@ -47,11 +47,11 @@ Telegram-бот для интерактивного доступа к стати
 **Стек:** Go · PostgreSQL · Telegram Bot API · Docker
 
 **Функции:**
--  Турнирная таблица (`/standings`)
--  Топ бомбардиров (`/top_scorers`)
--  Расписание матчей (`/schedule`)
+- Турнирная таблица (`/standings`)
+- Топ бомбардиров (`/top_scorers`)
+- Расписание матчей (`/schedule`)
 
-###  🌸Football Database (coursework)
+### Football Database (coursework)
 
 База данных информационной системы для проведения футбольных соревнований.
 8 таблиц, 14 бизнес-правил на триггерах, хранилище исторических данных.
@@ -59,14 +59,14 @@ Telegram-бот для интерактивного доступа к стати
 **Стек:** PostgreSQL · Triggers · Data Warehouse · ERD
 
 **Фишки:**
--  Автопересчёт счёта матча при добавлении гола
--  Вторая жёлтая → красная автоматически
--  Дисквалификация игрока при лимите карточек
--  Хранилище данных для аналитики по сезонам
+- Автопересчёт счёта матча при добавлении гола
+- Вторая жёлтая → красная автоматически
+- Дисквалификация игрока при лимите карточек
+- Хранилище данных для аналитики по сезонам
 
 <br>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=go,postgres,docker,linux,git,vscode,md&theme=gruvbox" alt="Tech Stack">
@@ -74,7 +74,7 @@ Telegram-бот для интерактивного доступа к стати
 
 <br>
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=wwwleria80&show_icons=true&theme=gruvbox&count_private=true&hide_border=true&title_color=C48B9F&icon_color=D4A5A5" alt="GitHub Stats">
@@ -83,7 +83,7 @@ Telegram-бот для интерактивного доступа к стати
 
 <br>
 
-## 🌸 Current Goals
+## Current Goals
 
 - [x] Learn Go basics (slices, structs, methods, pointers)
 - [x] Design PostgreSQL database with triggers and data warehouse
